@@ -1,0 +1,63 @@
+# SeBAz
+
+----
+
+Welcome to the SeBAz wiki! Here, you can find information related to the functioning of SeBAz
+
+----
+
+## How to use SeBAz
+* Pre-requisites for SeBAz
+* Why SeBAz runs *only* as **ROOT**
+* Options available in SeBAz
+* SeBAz naming convention
+* SeBAz silent run
+* SeBAz run with *ALL* the options
+* Use SeBAz to create report from *modified* CSV(s)
+* Going through the log files
+
+----
+
+## How to develop SeBAz
+* Pre-requisites for SeBAz
+* Understanding SeBAz.py
+* Understanding scripts
+* Understanding modules
+* Understanding argumentParser.py
+* Understanding benchmarks.py
+* Understanding optionsParser.py
+* Understanding reportGenerator.py
+
+----
+
+## Change-log
+
+**[v0.2.4](https://github.com/Deepak710/SeBAz/commit/f7bbe68cb4de8418ac688c0d40acd33041ca828a "")**
+
+> Completed all tests for CIS Distribution Independent Bench-marking
+
+**[v0.2.3](https://github.com/Deepak710/SeBAz/commit/b590ea225e8c63cb90709986773c9ad4ad20eb65 "")**
+
+> * Completed tests for CIS Distribution Independent Bench-marking until 6.1
+> * iptables when called concurrently locks the file. Hence, calling the command with the -w argument
+> * Report generation from existing CSV now uses ThreadPoolExecutor to run parallel (In case of multiple report generation)
+
+**[v0.2.2](https://github.com/Deepak710/SeBAz/commit/3dc26545739a0e2932e653e57751a4fbcf12896e "")**
+
+> Tests now run concurrently using MultiThreading concept, with ThreadPoolExecutor
+
+**v0.2.1 (Version control was not maintained)**
+
+> * Finished Independent [5*](https://github.com/Deepak710/SeBAz/commit/d05358c914451434c9a239e387e127e6215aae40 "") tests
+> * Log all the commands that are executed in order to perform the tests
+> * Removed [termcolor](https://pypi.org/project/termcolor/ "") and [shifted](https://github.com/Deepak710/SeBAz/commit/123ab304c0fd1d4bc6f5aaffe9c638741c19304f "") to using [huepy](https://pypi.org/project/huepy/ "")
+> * Removed [progressBar.py](https://gist.github.com/greenstick/b23e475d2bfdc3a82e34eaa1f6781ee4 "Thank you Greenstick") and [shifted](https://github.com/Deepak710/SeBAz/commit/543b7e18af4e4872ee911cefda1d2514cd7f8cd9 "") to using [enlighten](https://pypi.org/project/enlighten/ "")
+> * Create report from existing CSV
+> * Create report using [ReportLab](https://pypi.org/project/reportlab/ "")
+> * Generate CSV that contains results of the tests performed
+> * Started with tool that displays which controls passed/failed
+
+**v0.1.0 (Version control was not maintained)**
+
+> * Shifted to master branch from [linux](https://github.com/Deepak710/SeBAz/commits/linux "") branch
+> * Single [python script](https://github.com/Deepak710/SeBAz/tree/4e44a29cadb810b1c07460bcd4edc5d8016a4961 "score.py") that just displays the total score and exits
