@@ -1,34 +1,26 @@
 # SeBAz
-
-----
-
 Welcome to the SeBAz wiki! Here, you can find information related to the functioning of SeBAz
-
-----
+For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-silent-run "SeBAz silent run") is how you run SeBAz
 
 ## How to use SeBAz
-* Pre-requisites for SeBAz
-* Why SeBAz runs *only* as **ROOT**
-* Options available in SeBAz
-* SeBAz naming convention
-* SeBAz silent run
-* SeBAz run with *ALL* the options
-* Use SeBAz to create report from *modified* CSV(s)
-* Going through the log files
-
-----
+* [Pre-requisites for SeBAz](https://github.com/Deepak710/SeBAz/wiki/Pre-requisites-for-SeBAz "")
+* [Why SeBAz runs *only* as **ROOT**](https://github.com/Deepak710/SeBAz/wiki/Why-SeBAz-runs-only-as-ROOT "")
+* [Options available in SeBAz](https://github.com/Deepak710/SeBAz/wiki/Options-available-in-SeBAz "")
+* [SeBAz naming convention](https://github.com/Deepak710/SeBAz/wiki/SeBAz-naming-convention "")
+* [SeBAz silent run](https://github.com/Deepak710/SeBAz/wiki/SeBAz-silent-run "")
+* [SeBAz run with *ALL* the options](https://github.com/Deepak710/SeBAz/wiki/SeBAz-run-with-ALL-the-options "")
+* [Use SeBAz to create report from *modified* CSV(s)](https://github.com/Deepak710/SeBAz/wiki/Use-SeBAz-to-create-report-from-modified-CSV(s) "")
+* [Going through the log files](https://github.com/Deepak710/SeBAz/wiki/Going-through-the-log-files "")
 
 ## How to develop SeBAz
-* Pre-requisites for SeBAz
-* Understanding SeBAz.py
-* Understanding scripts
-* Understanding modules
-* Understanding argumentParser.py
-* Understanding benchmarks.py
-* Understanding optionsParser.py
-* Understanding reportGenerator.py
-
-----
+* [Pre-requisites for developing SeBAz](https://github.com/Deepak710/SeBAz/wiki/Pre-requisites-for-developing-SeBAz "")
+* [Understanding SeBAz.py](https://github.com/Deepak710/SeBAz/wiki/Understanding-SeBAz.py "")
+* [Understanding scripts](https://github.com/Deepak710/SeBAz/wiki/Understanding-scripts "")
+* [Understanding argumentParser.py](https://github.com/Deepak710/SeBAz/wiki/Understanding-argumentParser.py "")
+* [Understanding benchmarks.py](https://github.com/Deepak710/SeBAz/wiki/Understanding-benchmarks.py "")
+* [Understanding optionsParser.py](https://github.com/Deepak710/SeBAz/wiki/Understanding-optionsParser.py "")
+* [Understanding reportGenerator.py](https://github.com/Deepak710/SeBAz/wiki/Understanding-reportGenerator.py "")
+* [Compiling SeBAz using PyInstaller](https://github.com/Deepak710/SeBAz/wiki/Compiling-SeBAz-using-PyInstaller "")
 
 ## Change-log
 
