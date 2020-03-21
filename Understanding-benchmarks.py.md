@@ -8,6 +8,14 @@ To start off, this module is the heart of the tool and has the definitions of ho
 * `log_file`
 This is a **global** variable that contains the path to the folder where the log files are to be created. This is assigned whenever the `test` function is called and is used by the `check` function
 
+* `benchmark_`
+These variables contain the following
+    * recommendation number
+    * Scored (1) [OR] Not Scored (0)
+    * Server Profile -> Level 1 (1) [OR] Level 2 (2) [OR] N/A (0)
+    * Workstation Profile -> Level 1 (1) [OR] Level 2 (2) [OR] N/A (0)
+    * Control Explanation
+
 ## functions
 
 * **`check`**
