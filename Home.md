@@ -24,13 +24,27 @@ For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-si
 
 ## Change-log
 
+**[v0.3.3](https://github.com/Deepak710/SeBAz/commit/5e89a26a1852f7902542cc557484db6a69be7521 "")**
+
+> * Completed all tests for CIS Debian 9 Benchmarking
+> * Re-organized [scripts](https://github.com/Deepak710/SeBAz/tree/master/linux/scripts "") folder in accordance to distribution specific execution
+
+**[v0.3.2](https://github.com/Deepak710/SeBAz/commit/0c167e7178016167a76d673aa74823b078f42564 "")**
+
+> Completed tests for CIS Debian 9 Benchmarking until 5
+
+**[v0.3.1](https://github.com/Deepak710/SeBAz/commit/d4936cef9dcd4ff699b12763898dd7ee6be6e1be "")**
+
+> * Completed tests for CIS Debian 9 Benchmarking until 4.1
+> * Minor bug fixes in Independent tests
+
 **[v0.2.4](https://github.com/Deepak710/SeBAz/commit/f7bbe68cb4de8418ac688c0d40acd33041ca828a "")**
 
 > Completed all tests for CIS Distribution Independent Bench-marking
 
 **[v0.2.3](https://github.com/Deepak710/SeBAz/commit/b590ea225e8c63cb90709986773c9ad4ad20eb65 "")**
 
-> * Completed tests for CIS Distribution Independent Bench-marking until 6.1
+> * Completed tests for CIS Distribution Independent Benchmarking until 6.1
 > * iptables when called concurrently locks the file. Hence, calling the command with the -w argument
 > * Report generation from existing CSV now uses ThreadPoolExecutor to run parallel (In case of multiple report generation)
 
