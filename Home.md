@@ -23,6 +23,13 @@ For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-si
 * [Compiling SeBAz using PyInstaller](https://github.com/Deepak710/SeBAz/wiki/Compiling-SeBAz-using-PyInstaller "")
 
 ## Change-log
+**[v0.4.2](https://github.com/Deepak710/SeBAz/commit/e454d382b9ea68607617485c70ba1f6b4b7fc7af "")**
+
+> Completed all tests for CIS Ubuntu 18.04 LTS Benchmarking
+
+**[v0.4.1](https://github.com/Deepak710/SeBAz/commit/e0c2db9a27ccd9e2f711d1b395df229d821b709f "")**
+
+> Completed tests for CIS Ubuntu 18.04 LTS Benchmarking until 5
 
 **[v0.3.3](https://github.com/Deepak710/SeBAz/commit/5e89a26a1852f7902542cc557484db6a69be7521 "")**
 
