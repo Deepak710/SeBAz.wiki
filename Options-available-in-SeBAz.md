@@ -108,14 +108,10 @@ A description on multiple lines'
 ```
 
 ## --dist
-Use this option to specify distribution of auditing system if known. By default tests of the distribution **independent** CIS Benchmarks are done. Possible options are
+Use this option to specify distribution of auditing system if known. By default tests of the **CIS Distribution Independent Linux Benchmark v2.0.0** are done. Other possible options are
 
-* cen - CentOS
-* deb - Debian
-* fed - Fedora
-* red - RedHat
-* sus - SUSE
-* ubu - Ubuntu
+* deb - Debian 9 v1.0.1
+* ubu - Ubuntu 18.04 LTS v2.0.1
 
 `sudo ./SeBAz --dist deb`
   
