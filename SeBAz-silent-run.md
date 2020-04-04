@@ -1,4 +1,4 @@
-# SeBAz silent run
+<div align="justify">
 
 This page explains how to start using SeBAz
 
@@ -11,3 +11,4 @@ That is it. The following [files and folders](https://github.com/Deepak710/SeBAz
 This will give the directory where the command was executed. In most cases, by default, this would be the user's *home directory*
 
 Review the contents of None-None.SeBAz.pdf to check how the system stacked up against CIS Distribution Independent Benchmarks!
+</div>
