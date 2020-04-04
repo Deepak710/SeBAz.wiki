@@ -1,4 +1,4 @@
-# Pre-requisites for developing SeBAz
+<div align="justify">
 
 This page lists out all the tools required to start with the modification of SeBAz in accordance to *your* taste!
 
@@ -20,6 +20,8 @@ The following packages are used to make the tool great and needs to be installed
 
 * [PyInstaller](https://pypi.org/project/PyInstaller/ "") to bundle the code into a single package
 
+* [fabulous](https://pypi.org/project/fabulous/ "") to display image in the terminal
+
 To install all these packages, run the following commands
 
 > `python3.8 -m venv prodvirenv`
@@ -28,4 +30,5 @@ To install all these packages, run the following commands
 
 > `pip install --upgrade pip`
 
-> **`pip install reportlab huepy enlighten pyinstaller`**
+> **`pip install reportlab huepy enlighten pyinstaller fabulous`**
+</div>
