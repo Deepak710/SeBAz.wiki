@@ -1,4 +1,4 @@
-# Understanding SeBAz.py
+<div align="justify">
 
 This page explains what [SeBAz.py](https://github.com/Deepak710/SeBAz/blob/master/linux/SeBAz.py "") does
 
@@ -46,6 +46,8 @@ To start off, SeBAz.py is the entry point into all the scripts that make the too
 
 * `createPDF` from [reportGenerator.py](https://github.com/Deepak710/SeBAz/blob/master/linux/modules/reportGenerator.py "") to create the report in the current run
 
+* `Image` from [fabulous.image](https://github.com/Deepak710/SeBAz/wiki/Pre-requisites-for-developing-SeBAz#pip-packages "") to print the logo on the terminal
+
 ## Variables
 
 * `options` stores the options that was given as argument during program call. For more information, read [this](https://github.com/Deepak710/SeBAz/wiki/Understanding-argumentParser.py#variables "") wiki
@@ -85,3 +87,4 @@ To start off, SeBAz.py is the entry point into all the scripts that make the too
 * `result` stores the result of the benchmark as a string
 
 * `end` stores the total time taken to execute the program as a float
+</div>
