@@ -1,4 +1,4 @@
-# SeBAz naming convention
+<div align="justify">
 
 This page explains the naming convention that SeBAz uses
 
@@ -22,3 +22,4 @@ As explained in the [options](https://github.com/Deepak710/SeBAz/wiki/Options-av
 * timestamp.SeBAz.log
 
 > This is present in the logs [folder](https://github.com/Deepak710/SeBAz/wiki/SeBAz-naming-convention#folders-created "") and contains the execution start timestamp, the command executed, the result obtained and the command execution end timestamp
+</div>
