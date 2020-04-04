@@ -1,4 +1,4 @@
-# Understanding argumentParser.py
+<div align="justify">
 
 This page explains what [argumentParser.py](https://github.com/Deepak710/SeBAz/blob/master/linux/modules/argumentParser.py "") does
 
@@ -36,3 +36,4 @@ As explained by the argparse document above, every argument definition is taken 
 * `exp` is a list of all the controls that the uses wants the program to explain. To know how this works during runtime, refer [this](https://github.com/Deepak710/SeBAz/wiki/Options-available-in-SeBAz#--exp "") wiki
 
 * `verbose` is a boolean value, that specifies whether every result is to be displayed on the terminal or not. To know how this works during runtime, refer [this](https://github.com/Deepak710/SeBAz/wiki/Options-available-in-SeBAz#-v---verbose "") wiki
+</div>
