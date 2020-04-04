@@ -1,4 +1,3 @@
-# Pre-requisites for SeBAz
 <div align="justify">
 
 This page explains what is required in the system to be tested in order for SeBAz to work
