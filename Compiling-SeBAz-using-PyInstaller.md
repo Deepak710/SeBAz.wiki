@@ -1,4 +1,4 @@
-# Compiling SeBAz using PyInstaller
+<div align="justify">
 
 This page explains how the SeBAz binary is created
 
@@ -23,3 +23,4 @@ Additionally, the following quotes from [PyInstaller](https://pyinstaller.readth
 * seperate executables for specific platforms [[link](https://pyinstaller.readthedocs.io/en/stable/usage.html#making-gnu-linux-apps-forward-compatible "")]
 
 > The GNU/Linux standard libraries such as glibc are distributed in 64-bit and 32-bit versions, and these are not compatible. As a result you cannot bundle your app on a 32-bit system and run it on a 64-bit installation, nor vice-versa. You must make a unique version of the app for each word-length supported.
+</div>
