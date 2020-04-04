@@ -1,4 +1,4 @@
-# Understanding benchmarks.py
+<div align="justify">
 
 This page explains what [benchmarks.py](https://github.com/Deepak710/SeBAz/blob/master/linux/modules/benchmarks.py "") does
 
@@ -32,3 +32,4 @@ This function is called from [SeBAz.py](https://github.com/Deepak710/SeBAz/blob/
 
 * **`print_`**
 These functions print the recommendation number, message, and result on the terminal in the color as specified. `len` specifies how much space message can take on the terminal, so that the result would be right aligned to the end of the terminal
+</div>
