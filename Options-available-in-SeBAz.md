@@ -1,4 +1,4 @@
-# Options available in SeBAz
+<div align="justify">
 
 This page explains the arguments that SeBAz supports
 
@@ -148,3 +148,4 @@ Display tool version and exit
 `./SeBAz -V`
 
 `./SeBAz --version`
+</div>
