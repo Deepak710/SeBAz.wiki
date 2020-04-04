@@ -25,6 +25,12 @@ For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-si
 * [Compiling SeBAz using PyInstaller](https://github.com/Deepak710/SeBAz/wiki/Compiling-SeBAz-using-PyInstaller "")
 
 ## Change-log
+**[v0.5.0](https://github.com/Deepak710/SeBAz/commit/ea4ad7a624575837a2ef53944d3d9b0d35ee4876 "")**
+
+> * Added logo into the tool
+> * Changed report color theme to match logo
+> * Removed code for CentOS, Fedora, RedHat, and SUSE
+
 **[v0.4.2](https://github.com/Deepak710/SeBAz/commit/e454d382b9ea68607617485c70ba1f6b4b7fc7af "")**
 
 > Completed all tests for CIS Ubuntu 18.04 LTS Benchmarking
