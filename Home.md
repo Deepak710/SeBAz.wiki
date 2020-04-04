@@ -1,9 +1,11 @@
-# SeBAz
+# <img src="https://github.com/Deepak710/SeBAz/blob/master/Logo.png" alt="SeBAz"/>
+<div align="justify">
+
 Welcome to the SeBAz wiki! Here, you can find information related to the functioning of SeBAz
 For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-silent-run "SeBAz silent run") is how you run SeBAz
 
 ## How to use SeBAz
-* [Pre-requisites for SeBAz](https://github.com/Deepak710/SeBAz/wiki/Pre-requisites-for-SeBAz "")
+* [Pre-requisites for running SeBAz](https://github.com/Deepak710/SeBAz/wiki/Pre-requisites-for-SeBAz "")
 * [Why SeBAz runs *only* as **ROOT**](https://github.com/Deepak710/SeBAz/wiki/Why-SeBAz-runs-only-as-ROOT "")
 * [Options available in SeBAz](https://github.com/Deepak710/SeBAz/wiki/Options-available-in-SeBAz "")
 * [SeBAz naming convention](https://github.com/Deepak710/SeBAz/wiki/SeBAz-naming-convention "")
@@ -74,3 +76,4 @@ For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-si
 
 > * Shifted to master branch from [linux](https://github.com/Deepak710/SeBAz/commits/linux "") branch
 > * Single [python script](https://github.com/Deepak710/SeBAz/tree/4e44a29cadb810b1c07460bcd4edc5d8016a4961 "score.py") that just displays the total score and exits
+</div>
