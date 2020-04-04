@@ -1,4 +1,4 @@
-# Use SeBAz to create report from *modified* CSV(s)
+<div align="justify">
 
 This page explains how to modify the spreadsheet and generate a report from this file after the fact
 
@@ -29,3 +29,4 @@ As explained [here](https://github.com/Deepak710/SeBAz/wiki/Options-available-in
 `./SeBAz --report "*"`
 
 > Unless you change the score in the spreadsheet, the score **WILL NOT** change in the generated report
+</div>
