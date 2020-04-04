@@ -1,4 +1,4 @@
-# Going through the log files
+<div align="justify">
 
 This page explains how to make sense of the plethora of logs generated in [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-naming-convention#folders-created "") folder
 
@@ -30,3 +30,4 @@ In order to review a particular log, you **MUST** know the command. For example,
 So, to check what was the output from the system when the command was executed, run the following command and verify the result
 
 `cat $(grep -lr "modprobe -n -v cramfs" .)`
+</div>
