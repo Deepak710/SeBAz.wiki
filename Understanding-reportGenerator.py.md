@@ -1,4 +1,4 @@
-# Understanding reportGenerator.py
+<div align="justify">
 
 This page explains what [reportGenerator.py](https://github.com/Deepak710/SeBAz/blob/master/linux/modules/reportGenerator.py "") does
 
@@ -64,3 +64,4 @@ The function that calls all the above functions to generate a PDF from the CSV t
 
 * **`generatePDF`**
 The function that concurrently calls `createPDF` for all the reports that need to be generated from the spreadsheet(s) given as input
+</div>
