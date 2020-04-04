@@ -1,4 +1,4 @@
-# Understanding optionsParser.py
+<div align="justify">
 
 This page explains what [optionsParser.py](https://github.com/Deepak710/SeBAz/blob/master/linux/modules/optionsParser.py "") does
 
@@ -11,3 +11,4 @@ This function weeds out those recommendations that the user wanted, using the di
 
 * **`disp_exp`**
 In addition to weeding out the recommendations as  specified in `options`, this function also prints the control in a human readable format on the terminal. The function makes the program *quit* after displaying the necessary information.
+</div>
