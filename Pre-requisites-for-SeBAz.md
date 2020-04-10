@@ -14,19 +14,14 @@ ls /lib/x86_64-linux-gnu/libc-*
 The result will be something like `/lib/x86_64-linux-gnu/libc-2.30.so` where `2.30` signifies the glibc version
 
 ## System arch
-Make sure you are using the appropriate version of SeBAz based on the architecture of the system. This can be determined using the following command
+Make sure you are using the appropriate version of SeBAz based on the architecture of the system. Only **amd64** and **i386** are supported. This can be determined using the following command
 
 ```
-uname -r
+dpkg --print-architecture
 ```
 
-The result would be something like `5.4.0-kali4-amd64` where `amd64` signifies the architecture
+The result would be either
 
-
-Hence, for such a system, use SeBAz-amd64
-
-Supported architectures are
-
-* amd64
-* i686
+* amd64 - Signifying 64 bit architecture
+* i686 - Signifying 32 bit architecture
 </div>
