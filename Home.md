@@ -25,6 +25,13 @@ For all those impatient, [this](https://github.com/Deepak710/SeBAz/wiki/SeBAz-si
 * [Compiling SeBAz using PyInstaller](https://github.com/Deepak710/SeBAz/wiki/Compiling-SeBAz-using-PyInstaller "")
 
 ## Change-log
+
+**[v0.5.1](https://github.com/Deepak710/SeBAz/commit/7ff6e2efde13462f99ee71da66e22204fa8b61e1 "")**
+
+> * Fixed few tests, thanks to Przemek A. for pointing it out
+> * Changed the fonts used in the report
+> * Added a pie chart in the report showing result of tests
+
 **[v0.5.0](https://github.com/Deepak710/SeBAz/commit/ea4ad7a624575837a2ef53944d3d9b0d35ee4876 "")**
 
 > * Added logo into the tool
